@@ -1,0 +1,19 @@
+# Build outputs
+build/
+*.o
+*.d
+*.elf
+*.nds
+*.map
+*.lst
+*.arm9
+*.arm7
+
+# Save files
+*.sav
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
